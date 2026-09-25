@@ -46,7 +46,8 @@ def _default_select_no_override(identifier, all_entry_points):  # pylint: disabl
     if len(all_entry_points) == 1:
         return all_entry_points[0]
     elif len(all_entry_points) > 1:
-        raise AmbiguousPluginError(all_entry_points)
+        return all_entry_points[0]
+        # raise AmbiguousPluginError(all_entry_points)
 
 
 def default_select(identifier, all_entry_points):
